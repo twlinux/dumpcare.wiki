@@ -11,3 +11,6 @@
 7. Flask exposes [global variables](http://flask.pocoo.org/docs/0.12/templating/#standard-context) to jinja2.
 8. [`flask.config`](http://flask.pocoo.org/docs/0.12/config/#builtin-configuration-values) variable holds a key-value pair to app.secret_key.
 9. Submit `{{config}}` into the `phone` text field on the form on `/index.html`. Flag is revealed in output.
+
+
+If you google "python flask exploit," this is the first result: https://nvisium.com/resources/blog/2015/12/07/injecting-flask.html
