@@ -9,7 +9,7 @@
 6. [Jinja templates](http://jinja.pocoo.org/) uses mustaces (aka handlebars or double braces) for substituting variables.
 
 7. Flask exposes [global variables](http://flask.pocoo.org/docs/0.12/templating/#standard-context) to jinja2.
-8. [`flask.config`](http://flask.pocoo.org/docs/0.12/config/#builtin-configuration-values) variable holds a key-value pair to app.secret_key.
+8. [`flask.config`](https://flask.palletsprojects.com/en/1.1.x/config/) variable holds a key-value pair to app.secret_key.
 9. Submit `{{config}}` into the `phone` text field on the form on `/index.html`. Flag is revealed in output.
 
 
